@@ -5,10 +5,10 @@
   "type": "module",
   "main": "src/server.js",
   "license": "MIT",
-  "author": "x2wikodee",
+  "author": "swerahrt4",
   "repository": {
     "type": "git",
-    "url": "https://github.com/x2wikodee/skills-hub.git"
+    "url": "https://github.com/swerahrt4/skills-hub.git"
   },
   "engines": {
     "node": ">=22.0.0"
