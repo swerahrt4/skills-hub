@@ -1,0 +1,17 @@
+services:
+  skills-hub:
+    build: .
+    container_name: skills-hub
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3210}:3210"
+    environment:
+      PORT: 3210
+      HOST: 0.0.0.0
+      ALLOW_REGISTRATION: ${ALLOW_REGISTRATION:-invite}
+      SKILLS_HUB_ADMIN_TOKEN: ${SKILLS_HUB_ADMIN_TOKEN:-}
+    volumes:
+      - ./data:/app/data
+      - ./var:/app/var
+      - ./archive:/app/archive
+      - ./config:/app/config:ro

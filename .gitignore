@@ -1,0 +1,9 @@
+node_modules/
+.env
+var/*.db
+var/*.db-wal
+var/*.db-shm
+archive/
+data/users/
+*.log
+*.bak

@@ -1,0 +1,9 @@
+node_modules
+.env
+var
+archive
+data/users
+test
+.git
+*.log
+*.bak

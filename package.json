@@ -1,0 +1,35 @@
+{
+  "name": "skills-hub",
+  "version": "3.0.0",
+  "description": "Standalone, self-hostable, multi-user Agent Skills Hub & MCP Router built on Node.js 22+ with node:sqlite FTS5 + trigram search.",
+  "type": "module",
+  "main": "src/server.js",
+  "license": "MIT",
+  "author": "x2wikodee",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x2wikodee/skills-hub.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "skills",
+    "sqlite",
+    "fts5",
+    "self-hosted",
+    "multi-user"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/v3-multiuser.test.mjs",
+    "create-admin": "node scripts/create-admin.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "yaml": "^2.9.1"
+  }
+}
